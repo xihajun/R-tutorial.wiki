@@ -1,0 +1,1 @@
+Check this out: [rocker/rstudio](https://hub.docker.com/r/rocker/rstudio)
